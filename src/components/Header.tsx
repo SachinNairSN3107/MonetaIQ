@@ -14,6 +14,7 @@ const Header = () => {
     { name: 'Metals', path: '/metals' },
     { name: 'IPO', path: '/ipo' },
     { name: 'Stocks', path: '/stocks' },
+    { name: 'Stock Market', path: '/stock-market' },
     { name: 'Crypto', path: '/crypto' },
   ];
 

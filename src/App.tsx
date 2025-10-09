@@ -6,6 +6,7 @@ import MutualFund from './pages/MutualFund';
 import NFO from './pages/NFO';
 import IPO from './pages/IPO';
 import Stocks from './pages/Stocks';
+import StockMarket from './pages/StockMarket';
 import Crypto from './pages/Crypto';
 import APR from './pages/APR';
 import Metals from './pages/Metals';
@@ -66,6 +67,11 @@ function App() {
             <Route path="/stocks" element={
               <ProtectedRoute>
                 <Stocks />
+              </ProtectedRoute>
+            } />
+            <Route path="/stock-market" element={
+              <ProtectedRoute>
+                <StockMarket />
               </ProtectedRoute>
             } />
             <Route path="/crypto" element={
