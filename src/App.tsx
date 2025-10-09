@@ -34,7 +34,7 @@ function App() {
       }}
     >
       <Router>
-        <div className="min-h-screen bg-gray-50">
+        <div className="min-h-screen flex flex-center items-center bg-gray-50">
           <Header />
           <Routes>
             <Route path="/" element={<Homepage />} />
