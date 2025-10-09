@@ -38,7 +38,11 @@ function App() {
           <Header />
           <Routes>
             <Route path="/" element={<Homepage />} />
-            <Route path="/sign-in/*" element={<SignIn routing="path" path="/sign-in" />} />
+            <Route path="/sign-in/*" element={<SignIn class name {
+              constructor(params) {
+                
+              }
+            } routing="path" path="/sign-in" />} />
             <Route path="/sign-up/*" element={<SignUp routing="path" path="/sign-up" />} />
             <Route path="/mutual-fund" element={
               <ProtectedRoute>
